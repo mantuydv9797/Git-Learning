@@ -6,3 +6,5 @@ console.log(button);
 
 const fotter="Footer added to website";
 const login="Login page added";
+
+const payment="Payment gateway added";
