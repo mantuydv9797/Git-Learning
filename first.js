@@ -8,3 +8,5 @@ const fotter="Footer added to website";
 const login="Login page added";
 
 const payment="Payment gateway added";
+
+const cart="Return added to cart";
