@@ -13,3 +13,7 @@ const cart="Return added to cart";
 
 
 const changes="latetest change"
+
+const bug="bug have been fixed";
+
+const result=" result are already displyed";
